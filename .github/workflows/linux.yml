@@ -1,9 +1,6 @@
 name: Linux
 
 on:
-  push:
-    tags:
-      - '*'
   workflow_dispatch:
     inputs:
       tagname:

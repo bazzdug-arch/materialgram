@@ -1,3 +1,79 @@
+7.5.4.1 (23.12.26)
+
+- Official changelog:
+- Select several chats in the list to archive, mute or delete together.
+- Export chat history of a whole forum or a topic from its menu.
+- Pause animated profile pictures in chats in Power Usage settings.
+- Ask for confirmation before making a public channel private.
+- Reconnect faster after sleep or a network change.
+- Fix missing messages that arrive while the chats list is loading.
+- Many crash fixes and other bug fixes.
+- Craft a gift bought on-chain straight from the craft list.
+- Record voice messages without a muted start and fades.
+- Many crash fixes and other bug fixes.
+- Choose News channels by folders and hide channels from For You.
+- Translate For You posts automatically, set up in News Settings.
+- Open News in a separate window from the main menu.
+- Many crash fixes and other bug fixes.
+- Add a volume slider to the call audio menu.
+- Fix launching on Windows 7.
+- Fix Replies and forum topic icons in the macOS window title.
+- Many crash fixes and other bug fixes.
+- Read posts from your channels and recommended posts in News.
+- Speak a voice message and send it as text with Dictation.
+- Stake Grams from your Money section.
+- HTML profile pages of bots.
+- Share app sound in one-to-one screen shares.
+- Many crash fixes and other bug fixes.
+- Add music to stories.
+- Cancel story uploads from the stories list.
+- Improve text rendering on Windows.
+- Several crash fixes.
+- Bug fixes and other minor improvements.
+- On-chain gifts offers and sales from your Money section.
+- Memory safe and process isolated html widgets.
+- Stories drafting and posting.
+- Bot preview stories.
+- Post stories.
+- Bug fixes and other minor improvements.
+- Update Qt to 6.12 and other dependencies.
+- Bug fixes and other minor improvements.
+- Bug fixes and other minor improvements.
+- Bug fixes and other minor improvements.
+- Fix crash on launch on some Windows systems.
+- Bug fixes and other minor improvements.
+- HTML widgets in bots.
+- Ask for camera and microphone access in mini apps on Windows and macOS.
+- Fix custom download folder and other settings getting reset.
+- Fix maximized window jitter on Windows.
+- Fix notifications moving off screen on Windows.
+- Fix missing notifications in bots with topics.
+- Fix exports of migrated groups missing the old group history.
+- Fix code blocks losing the indentation of their first line.
+- Fix many crashes and other bugs.
+- Search apps, channels, posts and media in the search tabs.
+- Animate sent text messages flying into their bubbles.
+- Fix code blocks losing the indentation of their first line.
+- Fix save hotkeys doing nothing in media viewer.
+- Fix several crashes when forum topics are deleted.
+- Fix several other crashes and bugs.
+- Show TON DNS gift owners as links, not address groups.
+- Fix green video tint when using D3D9 backend with ANGLE on Windows.
+- Fix transparent unusable media viewer with ANGLE on Windows.
+- Fix inability to type '?' showing Shortcuts legend instead.
+- Fix text rendering ignoring system settings on Windows.
+- Fix Chinese characters not showing on older Windows.
+- Fix possible crash in context loss on Windows.
+- Fix respecting Focus Mode on Windows.
+- Fix menu translation on macOS.
+- Fix several other crashes.
+- Add DESKTOP_APP_DISABLE_PRIVATE_QT_API build option. (allows to build tdesktop without the need to rebuild on Qt updates at the price of feature degradation and KWindowSystem dependency)
+- Reply with quotes to rich messages.
+- Move your unique gifts to your Money card on the TON blockchain.
+- Decorate your Money card with your unique gifts.
+- QR code design for public usernames.
+- Migrate to Qt 6 on Windows.
+
 7.3.1.1 (17.10.26)
 
 - Official changelog:
