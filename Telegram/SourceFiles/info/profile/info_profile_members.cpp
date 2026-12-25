@@ -9,11 +9,12 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 #include <rpl/combine.h>
 #include "boxes/peers/add_participants_box.h"
+#include "data/data_channel.h"
+#include "data/data_chat.h"
 #include "data/data_user.h"
 #include "info/members/info_members_widget.h"
 #include "info/profile/info_profile_icon.h"
 #include "info/profile/info_profile_members_controllers.h"
-#include "info/profile/info_profile_values.h"
 #include "info/profile/info_profile_values.h"
 #include "info/profile/info_profile_widget.h"
 #include "info/info_content_widget.h"

@@ -325,7 +325,7 @@ ContactStatus::Bar::Bar(
 	st::historyContactStatusBlock)
 , _notSpam(
 	this,
-	tr::lng_new_contact_not_spam(tr::now, tr::upper),
+	tr::lng_new_contact_not_spam(tr::now),
 	st::historyContactStatusButton)
 , _share(
 	this,
@@ -470,8 +470,8 @@ void ContactStatus::Bar::showState(
 	_emojiStatusInfo->setVisible(has);
 	_addWithName = (type == Type::Add);
 	_block->setText((type == Type::BotInvite)
-		? tr::lng_new_contact_block_bot(tr::now, tr::upper)
-		: tr::lng_new_contact_block(tr::now, tr::upper));
+		? tr::lng_new_contact_block_bot(tr::now)
+		: tr::lng_new_contact_block(tr::now));
 	_report->setText((type == Type::ReportSpam)
 		? tr::lng_report_spam_and_leave(tr::now)
 		: tr::lng_report_spam(tr::now));

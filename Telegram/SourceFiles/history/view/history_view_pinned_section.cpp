@@ -609,7 +609,7 @@ void PinnedWidget::setMessagesCount(int count) {
 void PinnedWidget::refreshClearButtonText() {
 	const auto can = _history->peer->canPinMessages();
 	_clearButton->setText(can
-		? Ui::Text::Upper(tr::lng_pinned_unpin_all(
+		? tr::lng_pinned_unpin_all(
 			tr::now,
 			lt_count,
 			std::max(_messagesCount, 1))
