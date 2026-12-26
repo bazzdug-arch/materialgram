@@ -90,6 +90,14 @@ FilteredCommandLineArguments::FilteredCommandLineArguments(
 		pushArgument("cocoa:fontengine=freetype");
 #endif // !Q_OS_WIN
 	}
+#ifdef Q_OS_WIN
+	else {
+		// Prefer the GDI font engine for crisp hinted ClearType,
+		// like in older Qt 5 builds, over DirectWrite natural antialiasing.
+		pushArgument("-platform");
+		pushArgument("windows:nodirectwrite");
+	}
+#endif // Q_OS_WIN
 #endif // Q_OS_WIN || Q_OS_MACOS
 
 	pushArgument(nullptr);
